@@ -8,7 +8,6 @@ This is the baseline (medium demand level, 35 four-seat aircraft) reproducibilit
 - `aam_baseline.py`: read data, adjust parameters, solve MIP and export.
 - `data/model_data.npz`: baseline numeric inputs, with no pickled Python objects.
 - `data/indices.json`: node/route/plan/scenario index order; `data/config.json`: assumptions.
-- `data/*.csv`: readable baseline requests, frequencies, aircraft allocations, fares, costs and availability data.
 
 `q_28`, availability arrays, `V_28` and hourly demand have scenario as their first dimension. `plan_f`, `plan_gain`, `plan_B`, `plan_W` and `plan_K` define the menu. `route_*`, `node_kappa`, `E_mask`, `N`, `C`, `m` and `L` define physical/economic inputs. Passenger values in the last half-hour are retained in demand even when no on-demand task can finish by midnight. Scheduled bookings can choose an earlier departure in their booked hour.
 
